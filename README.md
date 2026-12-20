@@ -19,7 +19,6 @@ Creative Software Engineer | AI/ML Engineer | Full-Stack Developer | Prompt Engi
 const Aurox = {
   name: "Aurox",
   role: "AI & Full-Stack developer",
-  location: "Poland",
   focus: ["AI / ML", "Web Development", "Automation", "Prompt Engineering"],
   currentWork: "Building AI-powered tools and high-performance digital products",
   availability: "Open to freelance work and collaborations",
@@ -208,7 +207,6 @@ I am always open to discussing new projects, freelance opportunities, and collab
 
 - Email: [petrostarostsinskyi@gmail.com](mailto:petrostarostsinskyi@gmail.com)
 - GitHub: [github.com/Aurox215](https://github.com/Aurox215)
-- Location: Poland
 - Availability: Monday to Friday, 9AM - 6PM (CST)
 - Response time: Within 24 hours
 
